@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agence de Voyage</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="travel.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <div class="container">
+        <a class="navbar-brand" href="#">VoyagePro</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Destinations</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Circuits</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <section
+      class="hero d-flex align-items-center justify-content-center text-center"
+    >
+      <div class="text-white">
+        <h1>Explorez le Monde avec Nous</h1>
+        <p>Des destinations inoubliables, adaptées à vos rêves</p>
+        <a href="#destinations" class="btn btn-light btn-lg mt-3">Découvrir</a>
+      </div>
+    </section>
+    <section id="destinations" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Nos Destinations</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="images/paris.jpg" class="card-img-top" alt="Paris" />
+              <div class="card-body">
+                <h5 class="card-title">Paris</h5>
+                <p class="card-text">
+                  La ville lumière, idéale pour les amoureux de culture et de
+                  gastronomie.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="images/bali.jpg" class="card-img-top" alt="Bali" />
+              <div class="card-body">
+                <h5 class="card-title">Bali</h5>
+                <p class="card-text">
+                  Un paradis tropical avec ses plages magnifiques et sa culture
+                  unique.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img
+                src="images/newyork.jpg"
+                class="card-img-top"
+                alt="New York"
+              />
+              <div class="card-body">
+                <h5 class="card-title">New York</h5>
+                <p class="card-text">
+                  La ville qui ne dort jamais, parfaite pour une immersion
+                  urbaine.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="voyages" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4">Nos Circuits</h2>
+        <div class="accordion" id="voyagesAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#circuit1"
+              >
+                Circuit Europe
+              </button>
+            </h2>
+            <div
+              id="circuit1"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#voyagesAccordion"
+            >
+              <div class="accordion-body">
+                Découvrez les capitales européennes à travers un circuit de 10
+                jours.
+                <a href="#">Voir les détails</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#circuit2"
+              >
+                Circuit Asie
+              </button>
+            </h2>
+            <div
+              id="circuit2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#voyagesAccordion"
+            >
+              <div class="accordion-body">
+                Explorez la diversité asiatique à travers un circuit de 14
+                jours.
+                <a href="#">Voir les détails</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#circuit3"
+              >
+                Circuit Amérique
+              </button>
+            </h2>
+            <div
+              id="circuit3"
+              class="accordion-collapse collapse"
+              data-bs-parent="#voyagesAccordion"
+            >
+              <div class="accordion-body">
+                Découvrez l’Amérique du Nord et du Sud en un voyage
+                exceptionnel.
+                <a href="#">Voir les détails</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Contactez-nous</h2>
+        <form class="mx-auto" style="max-width: 600px">
+          <div class="mb-3">
+            <label for="name" class="form-label">Nom</label>
+            <input type="text" class="form-control" id="name" required />
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" required />
+          </div>
+          <div class="mb-3">
+            <label for="destination" class="form-label"
+              >Destination d’intérêt</label
+            >
+            <input type="text" class="form-control" id="destination" />
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Envoyer</button>
+        </form>
+      </div>
+    </section>
+    <footer class="bg-primary text-white text-center py-3">
+      <p>&copy; 2025 VoyagePro. Tous droits réservés.</p>
+      <div>
+        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+    />
+  </body>
+</html>

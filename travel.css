@@ -1,0 +1,106 @@
+/* Général */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #0066cc !important; /* bleu agence */
+}
+.navbar-brand {
+  font-weight: bold;
+  color: #fff !important;
+}
+.navbar-nav .nav-link {
+  color: #d6eaff !important;
+  transition: color 0.3s ease;
+}
+.navbar-nav .nav-link:hover {
+  color: #fff !important;
+}
+
+/* Hero Section */
+.hero {
+  background: url("images/hero-travel.jpg") center/cover no-repeat;
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+.hero .btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 1.1rem;
+}
+
+/* Destinations Section */
+#destinations h2 {
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+.card-title {
+  font-weight: bold;
+}
+.card:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+
+/* Accordion (Voyages) */
+#voyages .accordion-button {
+  background-color: #0066cc;
+  color: #fff;
+}
+#voyages .accordion-button:not(.collapsed) {
+  background-color: #004a99;
+}
+#voyages .accordion-body {
+  background-color: #e9f3ff;
+}
+
+/* Contact Section */
+#contact form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+#contact button {
+  background-color: #0066cc;
+  border: none;
+}
+#contact button:hover {
+  background-color: #004a99;
+}
+
+/* Footer */
+footer {
+  background-color: #0066cc;
+  color: #fff;
+}
+footer a {
+  color: #d6eaff;
+  margin: 0 8px;
+  text-decoration: none;
+  font-size: 1.3rem;
+}
+footer a:hover {
+  color: #fff;
+}

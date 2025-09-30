@@ -1,0 +1,108 @@
+/* Général */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff8f0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #8b0000; /* rouge foncé */
+}
+.navbar-brand {
+  font-weight: bold;
+  color: #fff !important;
+}
+.navbar-nav .nav-link {
+  color: #f8d7da !important;
+  transition: color 0.3s ease;
+}
+.navbar-nav .nav-link:hover {
+  color: #fff !important;
+}
+
+/* Hero Section */
+.hero {
+  background: url("images/hero-restaurant.jpg") center/cover no-repeat;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+.hero button {
+  margin-top: 1rem;
+}
+
+/* Menu Section */
+.menu-item {
+  text-align: center;
+  padding: 20px;
+}
+.menu-item img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+.menu-item img:hover {
+  transform: scale(1.05);
+}
+.menu-item h4 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.menu-item p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* About Section */
+.about img {
+  width: 100%;
+  border-radius: 10px;
+}
+.about-text {
+  padding: 20px;
+}
+
+/* Contact Section */
+.contact form {
+  max-width: 600px;
+  margin: auto;
+}
+.contact button {
+  background-color: #8b0000;
+  border: none;
+}
+.contact button:hover {
+  background-color: #a60000;
+}
+
+/* Footer */
+footer {
+  background-color: #8b0000;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+}
+footer a {
+  color: #f8d7da;
+  margin: 0 8px;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+footer a:hover {
+  color: #fff;
+}
